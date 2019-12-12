@@ -14,6 +14,8 @@ Lai varētu rakstīt kodu uz Arduino, lieto Arduino programmēšanas valoda. Val
 
 To lieto ar IDE palīdzību vai nu online versijā (Arduino Web Editor), vai nu desktop IDE.
 
+Es pats personīgi neesmu saskāries ar programmēšanu, tāpēc nav man pieredze. Bet visticamāk būtu vieglāk lietot Online versiju.
+
 ### I/O pini
 
 I/O pini (Jeb Input/Output pini) ir lietoti vai nu input vai output vajadzībai. Tam ir daudzi pielietojumi.
