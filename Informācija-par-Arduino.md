@@ -8,6 +8,8 @@ Arduino NANO ir mazs un breadboarda draudzīgs mikrokontrolieris.
 
 ![](https://duino4projects.com/wp-content/uploads/2018/08/Arduino-Nano-Tutorial-%E2%80%93-Pinout-Schematics.jpg)
 
+![](https://www.theengineeringprojects.com/wp-content/uploads/2018/06/introduction-to-arduino-nano-2-2.png)
+
 ### Arduino programmēšana
 
 Lai varētu rakstīt kodu uz Arduino, lieto Arduino programmēšanas valoda. Valoda sastāv no C un C++ funkcijām.
