@@ -6,6 +6,8 @@ ATMEGA 328 ir mikročips. To parasti lieto mazos projektos, kur ir vajadzīgs ma
 
 Arduino NANO ir mazs un breadboarda draudzīgs mikrokontrolieris.
 
+![](https://duino4projects.com/wp-content/uploads/2018/08/Arduino-Nano-Tutorial-%E2%80%93-Pinout-Schematics.jpg)
+
 ### Arduino programmēšana
 
 Lai varētu rakstīt kodu uz Arduino, lieto Arduino programmēšanas valoda. Valoda sastāv no C un C++ funkcijām.
